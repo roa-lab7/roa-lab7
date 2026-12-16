@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=172D49&height=200&section=header&text=DASEUL%20JANG&fontSize=45&fontColor=FFFFFF&desc=Financial%20Data%20Analyst%20in%20Training&descSize=18&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=172D49&height=200&section=header&text=SEUL&fontSize=45&fontColor=FFFFFF&desc=Financial%20Data%20Analyst%20in%20Training&descSize=18&descAlignY=65" width="100%"/>
 
 ### Finance × Technology × Data
 
